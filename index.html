@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Drawn in Red — Chicago Redlining Study</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --bg: #0d0d0d;
+        --text: #f0ece4;
+        --muted: #d4cfc7;
+        --accent: #ffdd57;
+        --divider: #333;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Inter", sans-serif;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .page {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 64px 20px 72px;
+      }
+
+      .mono {
+        font-family: "IBM Plex Mono", monospace;
+      }
+
+      .meta-line {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 12px;
+        color: var(--accent);
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        margin-bottom: 22px;
+      }
+
+      h1 {
+        font-family: Georgia, serif;
+        font-weight: 400;
+        font-size: 3.5rem;
+        line-height: 1.07;
+        margin: 0 0 14px;
+      }
+
+      .hook {
+        font-family: Georgia, serif;
+        font-style: italic;
+        font-weight: 400;
+        font-size: 1.3rem;
+        line-height: 1.6;
+        color: #cfcac2;
+        margin: 0 0 24px;
+      }
+
+      .byline {
+        font-size: 1.05rem;
+        color: var(--text);
+        margin: 0;
+      }
+
+      .divider {
+        height: 1px;
+        background: var(--divider);
+        margin: 34px 0;
+      }
+
+      .section-label {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11px;
+        color: var(--accent);
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+      }
+
+      p {
+        font-family: "Inter", sans-serif;
+        font-size: 1.05rem;
+        line-height: 1.85;
+        color: var(--muted);
+        max-width: 680px;
+        margin: 0 0 18px;
+      }
+
+      .rq {
+        color: var(--accent);
+        font-style: italic;
+      }
+
+      .legend {
+        margin-top: 10px;
+      }
+
+      .grade-bar {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin: 8px 0;
+      }
+
+      .grade-swatch {
+        width: 48px;
+        height: 20px;
+        border-radius: 3px;
+      }
+
+      .grade-label {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 13px;
+        color: var(--text);
+      }
+
+      .caption {
+        font-family: "Inter", sans-serif;
+        font-size: 0.98rem;
+        line-height: 1.7;
+        color: #bdb7af;
+        margin-top: 14px;
+        max-width: 680px;
+      }
+
+      .cta-button {
+        display: inline-block;
+        margin-top: 2rem;
+        padding: 14px 32px;
+        border: 1px solid var(--text);
+        color: var(--text);
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 14px;
+        text-decoration: none;
+        letter-spacing: 0.05em;
+        transition: background 0.2s ease, color 0.2s ease;
+      }
+
+      .cta-button:hover {
+        background: var(--text);
+        color: var(--bg);
+      }
+
+      footer {
+        margin-top: 80px;
+        padding-top: 24px;
+        border-top: 1px solid #222;
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11px;
+        color: #555;
+        line-height: 2;
+      }
+
+      .fade-in {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+      }
+
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (max-width: 520px) {
+        .page {
+          padding-top: 52px;
+        }
+        h1 {
+          font-size: 2.6rem;
+        }
+        .hook {
+          font-size: 1.15rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="fade-in">
+        <div class="meta-line">ECON 30 · Stanford University · 2026</div>
+        <h1>Drawn in Red: The Long Shadow of Redlining on Chicago's Housing Landscape</h1>
+        <p class="hook">
+          In 1938, federal surveyors colored Chicago's neighborhoods green, blue, yellow, and red.
+          Those colors still determine who builds wealth today.
+        </p>
+        <p class="byline">Ella Hamilton</p>
+      </header>
+
+      <div class="divider"></div>
+
+      <section class="fade-in" aria-labelledby="context">
+        <div class="section-label" id="context">Context</div>
+        <p>
+          Redlining was a systematic policy enacted by the Home Owners' Loan Corporation (HOLC)
+          between 1935 and 1940, in which American cities were divided into four mortgage risk
+          grades. Neighborhoods graded "D" — nearly always Black and immigrant communities — were
+          colored red on maps and denied access to federally backed mortgages. Chicago was one of
+          the most extensively mapped cities in the program, with 645 individual residential zones
+          assessed across the city.
+        </p>
+      </section>
+
+      <section class="fade-in" aria-labelledby="lit">
+        <div class="section-label" id="lit">Literature &amp; Background</div>
+        <p>
+          Research by Aaronson, Hartley &amp; Masters (2021, Federal Reserve Bank of Chicago) shows
+          that HOLC-graded D neighborhoods today have significantly lower home values, higher
+          poverty rates, and greater racial segregation than comparable areas graded A or B.
+          Rothstein's <span style="font-style: italic">The Color of Law</span> (2017) documents how
+          these policies constituted explicit state-sponsored segregation rather than private
+          discrimination. Recent work by Nardone et al. (2020) links redlined areas to persistent
+          health disparities including worse air quality and higher rates of chronic disease.
+        </p>
+      </section>
+
+      <section class="fade-in" aria-labelledby="rq">
+        <div class="section-label" id="rq">Research Question</div>
+        <p>
+          This project asks:
+          <span class="rq"
+            >How much of the present-day gap in home values, income, and racial composition across
+            Chicago census tracts can be explained by a neighborhood's historical HOLC grade?</span
+          >
+          Using real HOLC boundary data, ACS census tract data (2021–2023), and fixed-effects
+          regression, we estimate the persistent penalty of being historically redlined.
+        </p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="fade-in" aria-labelledby="preview">
+        <div class="section-label" id="preview">Interactive Preview</div>
+
+        <div class="legend" aria-label="HOLC grade legend">
+          <div class="grade-bar">
+            <div class="grade-swatch" style="background: #2e7d32"></div>
+            <div class="grade-label">A</div>
+          </div>
+          <div class="grade-bar">
+            <div class="grade-swatch" style="background: #2b6cb0"></div>
+            <div class="grade-label">B</div>
+          </div>
+          <div class="grade-bar">
+            <div class="grade-swatch" style="background: #d97706"></div>
+            <div class="grade-label">C</div>
+          </div>
+          <div class="grade-bar">
+            <div class="grade-swatch" style="background: #b91c1c"></div>
+            <div class="grade-label">D</div>
+          </div>
+        </div>
+
+        <p class="caption">
+          Each colored zone is a real HOLC polygon from the 1938 Chicago security map. Hover to
+          explore.
+        </p>
+
+        <a class="cta-button" href="code/redlining_story.html">→ Explore the Full Visual Essay</a>
+      </section>
+
+      <footer class="fade-in" aria-labelledby="sources">
+        <div class="section-label" id="sources">Data Sources</div>
+        <div>
+          HOLC Digitized Boundary Data: Mapping Inequality, University of Richmond (2023)<br />
+          Racial Demographics: ACS 5-Year Estimates 2021, Table B02001<br />
+          Median Home Value: ACS 5-Year Estimates 2021, Table B25077<br />
+          Median Household Income: ACS 5-Year Estimates 2023, Table B19013<br />
+          Analysis: Synthetic panel + fixed-effects regression (PanelOLS, linearmodels)
+        </div>
+      </footer>
+    </main>
+
+    <script>
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) e.target.classList.add("visible");
+          });
+        },
+        { threshold: 0.15 }
+      );
+
+      document.querySelectorAll(".fade-in").forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
+
